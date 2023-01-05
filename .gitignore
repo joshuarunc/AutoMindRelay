@@ -1,0 +1,10 @@
+# Project helpers
+*.log
+# Keeps dependencies out
+node_modules/
+# Build output
+dist/
+# Local caches
+tmp/
+AGENTS.md
+.DS_Store
