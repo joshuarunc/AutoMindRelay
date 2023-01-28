@@ -16,3 +16,7 @@ EchoTrail Studio is a solo-built idea catalog and micro-experiment tracker aimed
 - `docs/` tracks the ongoing reflection on effort, blockers, and next steps
 
 This repository mirrors a solo workflow: plan, implement a tiny piece, commit with a human tone, and keep iterating. Expect frequent small commits with handwritten summaries, occasional tests/examples, and a living log of what the next sprint should look like.
+
+## Logging helpers
+
+There are lightweight scripts under `scripts/` that read the idea captures, summarize them, and append a short journal entry so I can pick up where the last session left off. Each helper stays intentionally limited to plain Node APIs to keep the project runnable without installing extra tooling.
