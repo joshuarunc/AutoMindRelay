@@ -20,3 +20,7 @@ This repository mirrors a solo workflow: plan, implement a tiny piece, commit wi
 ## Logging helpers
 
 There are lightweight scripts under `scripts/` that read the idea captures, summarize them, and append a short journal entry so I can pick up where the last session left off. Each helper stays intentionally limited to plain Node APIs to keep the project runnable without installing extra tooling.
+
+- `node scripts/idea-capture.js --tags=ai,bot` prints only the ideas matching the filter tags for a focused session.
+- `node scripts/note-logger.js` generates a short recount of the ideas reviewed in the evening journal.
+- `node scripts/nightly-snapshot.js` writes tag counts to `docs/nightly-snapshot.md` so I can trace the balance of work over time.
