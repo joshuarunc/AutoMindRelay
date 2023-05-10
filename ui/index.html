@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>EchoTrail Studio Preview</title>
+  </head>
+  <body>
+    <header>
+      <h1>EchoTrail Studio</h1>
+      <p>Personal idea catalog and experiment tracker.</p>
+    </header>
+
+    <section id="filters">
+      <p>Use the tag filter to narrow the list.</p>
+      <input id="tag-input" placeholder="Enter tags, comma separated" />
+    </section>
+
+    <section id="idea-list">
+      <article class="idea-card" data-tags=""></article>
+    </section>
+
+    <script>
+      const sampleIdeas = [
+        {
+          title: 'Micro Scheduler for Weekly Journals',
+          trigger: 'Snapped out of last automation sprint',
+          goal: 'CLI that nudges me for bullet points and pushes them to Notion',
+          tags: ['bot', 'productivity'],
+          next_action: 'Draft the prompt list for the CLI',
+        },
+        {
+          title: 'Ambient Trade-Thinking Board',
+          trigger: 'Conversation about wallet personas',
+          goal: 'Lightweight view covering wallet activity and mood notes',
+          tags: ['trading', 'web3'],
+          next_action: 'Save CSV snapshots for the wallets I care about',
+        },
+        {
+          title: 'Teaching-Warm-Up Script',
+          trigger: 'Preparing for AI prompt livestream',
+          goal: 'Script that randomizes paired teaching prompts',
+          tags: ['tutorial', 'ai'],
+          next_action: 'List five topic buckets that need pairing logic',
+        },
+      ];
+
+      function renderIdeas(ideas) {
+        const container = document.getElementById('idea-list');
+        container.innerHTML = '';
+        ideas.forEach((idea) => {
+          const card = document.createElement('article');
+          card.className = 'idea-card';
+          card.innerHTML = `
+            <h2>${idea.title}</h2>
+            <p><strong>Trigger:</strong> ${idea.trigger}</p>
+            <p><strong>Goal:</strong> ${idea.goal}</p>
+            <p class="tags">${idea.tags.join(', ')}</p>
+            <p><strong>Next:</strong> ${idea.next_action}</p>
+          `;
+          container.appendChild(card);
+        });
+      }
+
+      document.getElementById('tag-input').addEventListener('input', (event) => {
+        const tags = event.target.value
+          .split(',')
+          .map((t) => t.trim())
+          .filter(Boolean);
+        if (!tags.length) {
+          renderIdeas(sampleIdeas);
+          return;
+        }
+        const filtered = sampleIdeas.filter((idea) =>
+          tags.every((tag) => idea.tags.includes(tag))
+        );
+        renderIdeas(filtered);
+      });
+
+      renderIdeas(sampleIdeas);
+    </script>
+  </body>
+</html>
