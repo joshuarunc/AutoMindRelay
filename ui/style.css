@@ -1,0 +1,41 @@
+:root {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #080a1f;
+  color: #f0f5ff;
+}
+body {
+  margin: 0;
+  padding: 32px;
+}
+header {
+  margin-bottom: 24px;
+}
+#filters {
+  margin-bottom: 16px;
+}
+#filters input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  color: inherit;
+}
+#idea-list {
+  display: grid;
+  gap: 12px;
+}
+.idea-card {
+  padding: 16px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.idea-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.25em;
+}
+.idea-card .tags {
+  font-style: italic;
+  color: #9ad1ff;
+}
