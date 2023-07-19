@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Micro Scheduler for Weekly Journals",
+    "shortGoal": "CLI that nudges me for bullet points and pushes them to Notion",
+    "tags": [
+      "bot",
+      "productivity"
+    ],
+    "nextAction": "Draft the prompt list for the CLI"
+  },
+  {
+    "title": "Ambient Trade-Thinking Board",
+    "shortGoal": "Lightweight view covering wallet activity and mood notes",
+    "tags": [
+      "trading",
+      "web3"
+    ],
+    "nextAction": "Save CSV snapshots for the wallets I care about"
+  },
+  {
+    "title": "Teaching-Warm-Up Script",
+    "shortGoal": "Script that randomizes paired teaching prompts",
+    "tags": [
+      "tutorial",
+      "ai"
+    ],
+    "nextAction": "List five topic buckets that need pairing logic"
+  }
+]
